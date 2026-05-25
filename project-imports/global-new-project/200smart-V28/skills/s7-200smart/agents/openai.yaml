@@ -1,0 +1,7 @@
+interface:
+  display_name: "S7-200 SMART V2.8"
+  short_description: "Automate active-block import/export, compile checks, encoding repair, and invalid-network detection for Micro/WIN SMART V2.8."
+  default_prompt: "Use $s7-200smart to prepare an AWL for V2.8, import it into the correct 200SMART block, compile it, and verify there are no invalid networks or missing-subroutine call errors."
+
+policy:
+  allow_implicit_invocation: true

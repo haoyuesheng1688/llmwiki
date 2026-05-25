@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aspen EDR Verify"
+  short_description: "Verify Aspen EDR shell-and-tube samples on Windows"
+  default_prompt: "Use $aspen-edr-shell-tube-verify to open a shell-and-tube sample in Aspen EDR and verify it runs successfully."

@@ -1,0 +1,203 @@
+﻿{
+    "generatedAt":  "2026-05-25T19:25:30.3023590+08:00",
+    "importRoot":  "D:\\skills\\codex\\LLMWIKI\\project-imports\\global-new-project",
+    "skillRecordCount":  18,
+    "uniqueSkillCount":  16,
+    "knowledgeRecordCount":  129,
+    "domains":  [
+                    {
+                        "domain":  "Engineering-Desktop-Automation",
+                        "skillRecordCount":  5
+                    },
+                    {
+                        "domain":  "Office-Word-Excel-WPS",
+                        "skillRecordCount":  7
+                    },
+                    {
+                        "domain":  "OS-Environment-Control",
+                        "skillRecordCount":  1
+                    },
+                    {
+                        "domain":  "PLC-TIA-HMI",
+                        "skillRecordCount":  5
+                    }
+                ],
+    "candidates":  [
+                       {
+                           "name":  "aspen-edr-shell-tube-verify",
+                           "domain":  "Engineering-Desktop-Automation",
+                           "primaryPath":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\SKILL.md",
+                           "allPaths":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Connect to a local Aspen Exchanger Design and Rating V11 window, open a shell-and-tube sample case, rerun it, and capture evidence screenshots on Windows. Use when the user asks to verify Aspen EDR, connect to an alre...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "aspen-spray-dryer-reader",
+                           "domain":  "Engineering-Desktop-Automation",
+                           "primaryPath":  "skills\\aspen-spray-dryer-reader\\SKILL.md",
+                           "allPaths":  "skills\\aspen-spray-dryer-reader\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Attach to an already-open Aspen Plus desktop session on Windows, inspect the live Aspen UI, capture the current Aspen window, and read spray dryer values such as outlet temperature, inlet temperature, airflow, and rel...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "autocad-mechanical-2026",
+                           "domain":  "Engineering-Desktop-Automation",
+                           "primaryPath":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\SKILL.md",
+                           "allPaths":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Attach to an already open AutoCAD Mechanical 2026 desktop instance on Windows and draw a square in the active drawing through AutoCAD COM automation. Use when the user says AutoCAD Mechanical 2026 is installed and ope...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "photoshop-cutout",
+                           "domain":  "Engineering-Desktop-Automation",
+                           "primaryPath":  "Photoshop-2024\\skills\\photoshop-cutout\\SKILL.md",
+                           "allPaths":  "Photoshop-2024\\skills\\photoshop-cutout\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Use when Adobe Photoshop is already open on Windows and the user wants Codex to connect to the active Photoshop document, remove the background or cut out the subject, optionally place the refined result back into the...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "solidworks-geometry-airflow",
+                           "domain":  "Engineering-Desktop-Automation",
+                           "primaryPath":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\SKILL.md",
+                           "allPaths":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Connect to an already open SOLIDWORKS session on Windows, inspect the active part, read selected face area, and compute airflow and velocity pressure from the selected inlet face. Use when the user asks to connect to ...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "excel-psychrometric-tool",
+                           "domain":  "Office-Word-Excel-WPS",
+                           "primaryPath":  "skills\\excel-psychrometric-tool\\SKILL.md",
+                           "allPaths":  "skills\\excel-psychrometric-tool\\SKILL.md; office-repo\\skills\\excel-psychrometric-tool\\SKILL.md",
+                           "duplicateCount":  2,
+                           "description":  "Build or refresh an Excel moist-air calculator workbook that derives the remaining psychrometric properties from any two independent inputs among air temperature, relative humidity, humidity ratio, and dew point tempe...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "insert-weather-into-word",
+                           "domain":  "Office-Word-Excel-WPS",
+                           "primaryPath":  "insert-weather-into-word\\SKILL.md",
+                           "allPaths":  "insert-weather-into-word\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Look up current weather for a city or district and insert a concise weather summary into an already open Microsoft Word document. Use when the user asks to type today\u0027s weather into Word, continue on the next line, or...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "office-desktop-assistant",
+                           "domain":  "Office-Word-Excel-WPS",
+                           "primaryPath":  "office-repo\\skills\\office-desktop-assistant\\SKILL.md",
+                           "allPaths":  "office-repo\\skills\\office-desktop-assistant\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Automate Microsoft Word and Excel desktop work on Windows. Use when Codex needs to type into an already open Word document, create a formatted docx on disk, create or style an Excel workbook, transcribe structured ima...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "wps-excel-case",
+                           "domain":  "Office-Word-Excel-WPS",
+                           "primaryPath":  "Wps\\skills\\wps-excel-case\\SKILL.md",
+                           "allPaths":  "Wps\\skills\\wps-excel-case\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Open WPS Spreadsheets (ET) or Microsoft Excel, create a new workbook, and insert a formatted sample table or matrix. Use when the user asks to open WPS Excel, WPS琛ㄦ牸, or ET and enter a sales case, inventory sheet, att...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "wps-word-insert-text",
+                           "domain":  "Office-Word-Excel-WPS",
+                           "primaryPath":  "Wps\\skills\\wps-word-insert-text\\SKILL.md",
+                           "allPaths":  "Wps\\skills\\wps-word-insert-text\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Insert text into the active WPS Word or Microsoft Word document through desktop automation on Windows. Use when the user asks to type text into an already open WPS Word document, continue on the next line, add a trans...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "wps-word-weather",
+                           "domain":  "Office-Word-Excel-WPS",
+                           "primaryPath":  "Wps\\skills\\wps-word-weather\\SKILL.md",
+                           "allPaths":  "Wps\\skills\\wps-word-weather\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Look up live weather for a city or district and insert a concise weather line into an active WPS Word or Microsoft Word document. Use when the user asks to type today\u0027s weather into WPS Word, add a translated weather ...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "wsl-ubuntu-control",
+                           "domain":  "OS-Environment-Control",
+                           "primaryPath":  "Ubuntu\\skills\\wsl-ubuntu-control\\SKILL.md",
+                           "allPaths":  "Ubuntu\\skills\\wsl-ubuntu-control\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Control a local Ubuntu or other WSL distro from Windows through `wsl.exe`. Use when Codex needs to run Linux commands in a local Ubuntu terminal, inspect or modify files under `/home` or `/mnt/c`, create text files in...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "eplan-io-closed-loop",
+                           "domain":  "PLC-TIA-HMI",
+                           "primaryPath":  "skills\\eplan-io-closed-loop\\SKILL.md",
+                           "allPaths":  "skills\\eplan-io-closed-loop\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Connect to an already open EPLAN Electric P8 project on Windows, discover the active project, export a read-only PLC IO point list, and summarize the closed-loop input/output map as CSV and text. Use when the user ask...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "s7-200smart",
+                           "domain":  "PLC-TIA-HMI",
+                           "primaryPath":  "200smart-V28\\skills\\s7-200smart\\SKILL.md",
+                           "allPaths":  "200smart-V28\\skills\\s7-200smart\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Use when working with Siemens S7-200 SMART or STEP 7-Micro/WIN SMART V2.8 on Windows, especially to import or export active blocks, compile with keyboard shortcuts, verify output-window results, repair AWL encoding is...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "tia-openness-bag-pulse",
+                           "domain":  "PLC-TIA-HMI",
+                           "primaryPath":  "skills\\tia-openness-bag-pulse\\SKILL.md",
+                           "allPaths":  "skills\\tia-openness-bag-pulse\\SKILL.md; TIA-V17-repo\\skills\\tia-openness-bag-pulse\\SKILL.md",
+                           "duplicateCount":  2,
+                           "description":  "Use when working in an open Siemens TIA Portal V17 project through Openness, especially for SCL bag pulse logic, PLC/HMI tag tables, TP1200 screens or popup screens, WinCC VB scripts, cycles, text lists, graphic lists...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       },
+                       {
+                           "name":  "wincc-flexible-smart-v5",
+                           "domain":  "PLC-TIA-HMI",
+                           "primaryPath":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\SKILL.md",
+                           "allPaths":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\SKILL.md",
+                           "duplicateCount":  1,
+                           "description":  "Attach to an already-open Siemens WinCC flexible SMART V5 editor on Windows, bring the HmiES window onscreen, inspect the active hmismart project session, capture the live editor window, and help locate HMI tag addres...",
+                           "promotionPriority":  "high",
+                           "promotionStatus":  "candidate-only",
+                           "promotionPolicy":  "promote-on-demand"
+                       }
+                   ]
+}

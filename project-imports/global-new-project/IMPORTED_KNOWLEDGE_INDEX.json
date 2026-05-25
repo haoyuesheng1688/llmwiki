@@ -1,0 +1,905 @@
+﻿[
+    {
+        "path":  "200smart-V28\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2840,
+        "lastWriteTime":  "2026-05-13T06:07:12"
+    },
+    {
+        "path":  "200smart-V28\\scripts\\install-skill.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1098,
+        "lastWriteTime":  "2026-04-18T07:48:30"
+    },
+    {
+        "path":  "200smart-V28\\scripts\\smoke-test-skill.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1650,
+        "lastWriteTime":  "2026-05-13T06:06:39"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\references\\bag-pulse-dust-collector-4bags.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2620,
+        "lastWriteTime":  "2026-04-18T07:48:30"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\references\\troubleshooting.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2612,
+        "lastWriteTime":  "2026-05-13T06:06:27"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\scripts\\capture_200smart_window.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  315,
+        "lastWriteTime":  "2026-04-18T07:48:30"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\scripts\\export_active_block_200smart_v28.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1678,
+        "lastWriteTime":  "2026-05-13T06:05:17"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\scripts\\find_open_200smart_process.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  386,
+        "lastWriteTime":  "2026-04-18T07:48:30"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\scripts\\import_active_block_and_compile_200smart_v28.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  2426,
+        "lastWriteTime":  "2026-05-13T06:04:59"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\scripts\\import_and_compile_200smart_v28.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  3878,
+        "lastWriteTime":  "2026-05-13T06:04:25"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\scripts\\mwsmart_v28_common.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  8150,
+        "lastWriteTime":  "2026-05-13T06:04:09"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\scripts\\prepare_200smart_awl_file.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1960,
+        "lastWriteTime":  "2026-05-13T06:09:08"
+    },
+    {
+        "path":  "200smart-V28\\skills\\s7-200smart\\scripts\\read_200smart_output_window.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  71,
+        "lastWriteTime":  "2026-04-18T07:48:30"
+    },
+    {
+        "path":  "200SMART-V30\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  271,
+        "lastWriteTime":  "2026-04-18T07:42:41"
+    },
+    {
+        "path":  "Aspen-Exchanger-V11\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1620,
+        "lastWriteTime":  "2026-04-18T07:57:01"
+    },
+    {
+        "path":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\scripts\\run_shell_tube_sample.py",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  5736,
+        "lastWriteTime":  "2026-04-15T20:46:50"
+    },
+    {
+        "path":  "AutoCAD-2026\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  828,
+        "lastWriteTime":  "2026-04-18T07:56:13"
+    },
+    {
+        "path":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\scripts\\draw-square-in-open-autocad.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1936,
+        "lastWriteTime":  "2026-04-18T07:56:13"
+    },
+    {
+        "path":  "docs\\appendices\\appendix_summary.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  106,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\appendices\\plc_aiqm_scaled_points.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2138,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\appendices\\plc_alarm_points.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  10771,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\appendices\\plc_analog_input_map.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1010,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\appendices\\plc_analog_output_map.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  263,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\appendices\\plc_digital_input_map.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2393,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\appendices\\plc_digital_output_map.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  3476,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\appendices\\plc_iom_symbolic_points.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  10128,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\appendices\\plc_m_command_points.csv",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  8498,
+        "lastWriteTime":  "2026-04-13T19:30:00"
+    },
+    {
+        "path":  "docs\\BagPulseDustCollector_200SMART_Readme.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  3267,
+        "lastWriteTime":  "2026-04-11T21:05:59"
+    },
+    {
+        "path":  "docs\\GLOBAL_SKILL_KB_INDEX.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  3776,
+        "lastWriteTime":  "2026-05-14T06:02:13"
+    },
+    {
+        "path":  "docs\\TIA_V17_闭路循环喷雾干燥机操作说明书.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  24602,
+        "lastWriteTime":  "2026-04-13T19:44:13"
+    },
+    {
+        "path":  "docs\\TIA_V17_喷雾干燥机操作步骤速查版.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  10031,
+        "lastWriteTime":  "2026-04-13T19:44:13"
+    },
+    {
+        "path":  "docs\\tia_vip2_archive_log_README.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2066,
+        "lastWriteTime":  "2026-05-14T01:09:32"
+    },
+    {
+        "path":  "Eplan-V29\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1887,
+        "lastWriteTime":  "2026-04-18T08:04:03"
+    },
+    {
+        "path":  "Eplan-V29\\scripts\\export-open-eplan-io.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  546,
+        "lastWriteTime":  "2026-04-18T08:01:00"
+    },
+    {
+        "path":  "Eplan-V29\\scripts\\install-skill-to-codex-home.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1083,
+        "lastWriteTime":  "2026-04-18T08:01:00"
+    },
+    {
+        "path":  "Hmismart-V5\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  604,
+        "lastWriteTime":  "2026-04-18T08:00:21"
+    },
+    {
+        "path":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\references\\cache-layout.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  868,
+        "lastWriteTime":  "2026-04-18T08:00:21"
+    },
+    {
+        "path":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\references\\variable-lookup.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  981,
+        "lastWriteTime":  "2026-04-18T08:00:21"
+    },
+    {
+        "path":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\capture-wincc-smart-window.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  510,
+        "lastWriteTime":  "2026-04-18T08:00:52"
+    },
+    {
+        "path":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\find-open-wincc-smart-process.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  980,
+        "lastWriteTime":  "2026-04-18T08:00:52"
+    },
+    {
+        "path":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\inspect-wincc-smart-session.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1508,
+        "lastWriteTime":  "2026-04-18T08:00:52"
+    },
+    {
+        "path":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\lib-wincc-smart.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  6125,
+        "lastWriteTime":  "2026-04-18T08:02:13"
+    },
+    {
+        "path":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\move-wincc-smart-window.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  755,
+        "lastWriteTime":  "2026-04-18T08:00:52"
+    },
+    {
+        "path":  "insert-weather-into-word\\scripts\\insert-into-active-word.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  391,
+        "lastWriteTime":  "2026-04-11T22:24:22"
+    },
+    {
+        "path":  "office-repo\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2217,
+        "lastWriteTime":  "2026-04-18T07:52:32"
+    },
+    {
+        "path":  "office-repo\\skills\\excel-psychrometric-tool\\scripts\\build_excel_psychrometric_tool.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  11169,
+        "lastWriteTime":  "2026-04-12T00:17:09"
+    },
+    {
+        "path":  "office-repo\\skills\\office-desktop-assistant\\references\\payload-shapes.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  866,
+        "lastWriteTime":  "2026-04-18T07:59:08"
+    },
+    {
+        "path":  "office-repo\\skills\\office-desktop-assistant\\scripts\\insert-into-active-word.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  616,
+        "lastWriteTime":  "2026-04-18T07:47:08"
+    },
+    {
+        "path":  "office-repo\\skills\\office-desktop-assistant\\scripts\\new-excel-table.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  4429,
+        "lastWriteTime":  "2026-04-18T07:47:37"
+    },
+    {
+        "path":  "office-repo\\skills\\office-desktop-assistant\\scripts\\new-word-document.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1743,
+        "lastWriteTime":  "2026-04-18T07:47:08"
+    },
+    {
+        "path":  "office-repo\\skills\\office-desktop-assistant\\scripts\\office-common.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1910,
+        "lastWriteTime":  "2026-04-18T07:47:37"
+    },
+    {
+        "path":  "Photoshop-2024\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1688,
+        "lastWriteTime":  "2026-04-18T07:59:08"
+    },
+    {
+        "path":  "Photoshop-2024\\scripts\\install-skill.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1378,
+        "lastWriteTime":  "2026-04-18T07:59:08"
+    },
+    {
+        "path":  "Photoshop-2024\\scripts\\smoke-test.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1511,
+        "lastWriteTime":  "2026-04-18T07:59:34"
+    },
+    {
+        "path":  "Photoshop-2024\\skills\\photoshop-cutout\\references\\troubleshooting.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1408,
+        "lastWriteTime":  "2026-04-18T07:59:08"
+    },
+    {
+        "path":  "Photoshop-2024\\skills\\photoshop-cutout\\scripts\\photoshop-cutout.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  11967,
+        "lastWriteTime":  "2026-04-18T07:59:08"
+    },
+    {
+        "path":  "README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1598,
+        "lastWriteTime":  "2026-05-14T06:02:13"
+    },
+    {
+        "path":  "scripts\\audit-project-cleanliness.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  981,
+        "lastWriteTime":  "2026-05-14T06:02:13"
+    },
+    {
+        "path":  "scripts\\generate_tia_manual_appendices.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  6192,
+        "lastWriteTime":  "2026-04-13T19:29:47"
+    },
+    {
+        "path":  "scripts\\solidworks_active_part_probe.vbs",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  3210,
+        "lastWriteTime":  "2026-04-13T22:12:29"
+    },
+    {
+        "path":  "scripts\\solidworks_selected_face_area.vbs",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1574,
+        "lastWriteTime":  "2026-04-13T22:08:37"
+    },
+    {
+        "path":  "skills\\aspen-spray-dryer-reader\\scripts\\capture_aspen_window.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1919,
+        "lastWriteTime":  "2026-04-13T22:44:59"
+    },
+    {
+        "path":  "skills\\aspen-spray-dryer-reader\\scripts\\find_open_aspen_process.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  936,
+        "lastWriteTime":  "2026-04-13T22:44:59"
+    },
+    {
+        "path":  "skills\\aspen-spray-dryer-reader\\scripts\\search_aspen_ui_text.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1944,
+        "lastWriteTime":  "2026-04-13T22:44:59"
+    },
+    {
+        "path":  "skills\\eplan-io-closed-loop\\scripts\\export-eplan-io.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  7790,
+        "lastWriteTime":  "2026-04-14T00:21:57"
+    },
+    {
+        "path":  "skills\\eplan-io-closed-loop\\scripts\\find-open-eplan-project.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1364,
+        "lastWriteTime":  "2026-04-14T00:21:15"
+    },
+    {
+        "path":  "skills\\eplan-io-closed-loop\\scripts\\run-open-project-io-export.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1449,
+        "lastWriteTime":  "2026-04-14T00:21:57"
+    },
+    {
+        "path":  "skills\\excel-psychrometric-tool\\scripts\\build_excel_psychrometric_tool.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  11169,
+        "lastWriteTime":  "2026-04-12T00:17:09"
+    },
+    {
+        "path":  "skills\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1125,
+        "lastWriteTime":  "2026-05-14T06:02:13"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\default-io-map.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1125,
+        "lastWriteTime":  "2026-04-11T22:20:42"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\generated-objects.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1181,
+        "lastWriteTime":  "2026-04-11T22:20:51"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\hmi-advanced-objects.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  4899,
+        "lastWriteTime":  "2026-05-13T21:57:05"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\hmi-data-record-audit-vb.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  4112,
+        "lastWriteTime":  "2026-05-14T01:03:02"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\hmi-plc-linked-tags.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  3131,
+        "lastWriteTime":  "2026-05-14T00:32:59"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\hmi-popup-sim-800x800.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  7273,
+        "lastWriteTime":  "2026-05-14T00:33:11"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\hmi-screen-popup-import.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2999,
+        "lastWriteTime":  "2026-05-13T21:23:59"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\hmi-structured-tag-naming.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2756,
+        "lastWriteTime":  "2026-05-14T00:33:05"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\tia-v17-shortcuts.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  3450,
+        "lastWriteTime":  "2026-05-13T21:03:30"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\wincc-rtpro-data-record-vb.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  7269,
+        "lastWriteTime":  "2026-05-14T03:51:43"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\references\\wincc-rt-professional-scripts.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  3770,
+        "lastWriteTime":  "2026-05-14T01:30:33"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\add-data1-inlet-temp-p.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  11515,
+        "lastWriteTime":  "2026-05-14T01:04:23"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\compile-current-hmi-target.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  3485,
+        "lastWriteTime":  "2026-05-13T23:34:03"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\compile-rtpro-hmi-device.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  2584,
+        "lastWriteTime":  "2026-05-14T01:31:01"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\create-popup-sim-visual-screen.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  32762,
+        "lastWriteTime":  "2026-05-14T00:10:22"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\export-hmi-screens-and-tags.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  4329,
+        "lastWriteTime":  "2026-05-14T01:04:23"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\export-hmi-tag-table.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  3284,
+        "lastWriteTime":  "2026-05-14T00:25:36"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\export-rtpro-script-snapshot.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  2034,
+        "lastWriteTime":  "2026-05-14T01:31:01"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-plc-linked-tagset.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  11327,
+        "lastWriteTime":  "2026-05-14T00:30:59"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tag.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  6604,
+        "lastWriteTime":  "2026-05-13T23:25:49"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tagset.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  10161,
+        "lastWriteTime":  "2026-05-14T00:12:27"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-hmi-advanced-loop.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  8234,
+        "lastWriteTime":  "2026-05-13T21:57:56"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-body-export-patch-import.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  12517,
+        "lastWriteTime":  "2026-05-14T02:34:51"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-editor-export-patch-import.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  6503,
+        "lastWriteTime":  "2026-05-14T01:57:37"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-regex-body-replace.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  7891,
+        "lastWriteTime":  "2026-05-14T02:40:10"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\new-rtpro-vb-manual-fill-files.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  3669,
+        "lastWriteTime":  "2026-05-14T03:51:12"
+    },
+    {
+        "path":  "skills\\tia-openness-bag-pulse\\scripts\\verify-rtpro-data-record-field.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  6178,
+        "lastWriteTime":  "2026-05-14T01:46:30"
+    },
+    {
+        "path":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_active_part_metrics.py",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1239,
+        "lastWriteTime":  "2026-04-18T07:54:47"
+    },
+    {
+        "path":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_selected_face_airflow.py",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  2238,
+        "lastWriteTime":  "2026-04-18T07:54:47"
+    },
+    {
+        "path":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_selected_face_metrics.py",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1308,
+        "lastWriteTime":  "2026-04-18T07:54:47"
+    },
+    {
+        "path":  "TIA-V17-repo\\knowledge\\export_snapshot.txt",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2650,
+        "lastWriteTime":  "2026-05-13T21:53:19"
+    },
+    {
+        "path":  "TIA-V17-repo\\knowledge\\import_export_loop.txt",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  833,
+        "lastWriteTime":  "2026-05-13T21:54:59"
+    },
+    {
+        "path":  "TIA-V17-repo\\knowledge\\tia-v17-hmi-advanced-objects.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1454,
+        "lastWriteTime":  "2026-05-13T21:57:05"
+    },
+    {
+        "path":  "TIA-V17-repo\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1488,
+        "lastWriteTime":  "2026-04-18T07:53:34"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\default-io-map.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1125,
+        "lastWriteTime":  "2026-04-11T22:20:42"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\generated-objects.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1181,
+        "lastWriteTime":  "2026-04-11T22:20:51"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-advanced-objects.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  4899,
+        "lastWriteTime":  "2026-05-13T21:57:05"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-plc-linked-tags.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  3131,
+        "lastWriteTime":  "2026-05-14T00:32:59"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-popup-sim-800x800.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  7273,
+        "lastWriteTime":  "2026-05-14T00:33:11"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-screen-popup-import.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2999,
+        "lastWriteTime":  "2026-05-13T21:23:59"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-structured-tag-naming.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  2756,
+        "lastWriteTime":  "2026-05-14T00:33:05"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\tia-v17-shortcuts.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  3450,
+        "lastWriteTime":  "2026-05-13T21:03:30"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\compile-current-hmi-target.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  3485,
+        "lastWriteTime":  "2026-05-13T23:34:03"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\create-popup-sim-visual-screen.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  32762,
+        "lastWriteTime":  "2026-05-14T00:10:22"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\export-hmi-tag-table.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  3284,
+        "lastWriteTime":  "2026-05-14T00:25:36"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-plc-linked-tagset.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  11327,
+        "lastWriteTime":  "2026-05-14T00:30:59"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tag.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  6604,
+        "lastWriteTime":  "2026-05-13T23:25:49"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tagset.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  10161,
+        "lastWriteTime":  "2026-05-14T00:12:27"
+    },
+    {
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\invoke-hmi-advanced-loop.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  8234,
+        "lastWriteTime":  "2026-05-13T21:57:56"
+    },
+    {
+        "path":  "Ubuntu\\skills\\wsl-ubuntu-control\\references\\path-and-command-patterns.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1412,
+        "lastWriteTime":  "2026-04-18T08:00:48"
+    },
+    {
+        "path":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\invoke-wsl-command.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1491,
+        "lastWriteTime":  "2026-04-18T08:01:17"
+    },
+    {
+        "path":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\smoke-test.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1035,
+        "lastWriteTime":  "2026-04-18T08:01:17"
+    },
+    {
+        "path":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\write-file-in-ubuntu.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1392,
+        "lastWriteTime":  "2026-04-18T08:02:34"
+    },
+    {
+        "path":  "Wps\\README.md",
+        "sourceType":  "framework-readme",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1572,
+        "lastWriteTime":  "2026-04-18T08:01:10"
+    },
+    {
+        "path":  "Wps\\scripts\\install-skills.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1423,
+        "lastWriteTime":  "2026-04-18T08:01:10"
+    },
+    {
+        "path":  "Wps\\scripts\\validate-skills.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  876,
+        "lastWriteTime":  "2026-04-18T08:01:10"
+    },
+    {
+        "path":  "Wps\\skills\\wps-excel-case\\references\\case-catalog.md",
+        "sourceType":  "knowledge-doc",
+        "recommendation":  "llmwiki-source",
+        "bytes":  1055,
+        "lastWriteTime":  "2026-04-18T08:02:42"
+    },
+    {
+        "path":  "Wps\\skills\\wps-excel-case\\scripts\\new-wps-excel-case.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  13153,
+        "lastWriteTime":  "2026-04-18T08:02:42"
+    },
+    {
+        "path":  "Wps\\skills\\wps-word-insert-text\\scripts\\insert-into-active-word.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1986,
+        "lastWriteTime":  "2026-04-18T08:03:20"
+    },
+    {
+        "path":  "Wps\\skills\\wps-word-weather\\scripts\\insert-into-active-word.ps1",
+        "sourceType":  "script",
+        "recommendation":  "direct-reference",
+        "bytes":  1986,
+        "lastWriteTime":  "2026-04-18T08:03:20"
+    }
+]

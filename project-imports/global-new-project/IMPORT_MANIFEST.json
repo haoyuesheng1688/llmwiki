@@ -1,0 +1,1378 @@
+﻿{
+    "generatedAt":  "2026-05-25T18:41:16.2159547+08:00",
+    "sourceRoot":  "C:\\Users\\QF100\\Documents\\New project",
+    "targetRoot":  "D:\\skills\\codex\\LLMWIKI\\project-imports\\global-new-project",
+    "policy":  "copy-only; source project must remain unchanged",
+    "priority":  "LLMWIKI project-local skills and rules take precedence; imported assets are references or candidate skills",
+    "excludedDirectories":  [
+                                ".git",
+                                "_archive",
+                                "_research",
+                                "node_modules",
+                                ".venv",
+                                ".mypy_cache",
+                                ".pytest_cache",
+                                ".cache",
+                                "dist",
+                                "build",
+                                "__pycache__"
+                            ],
+    "excludedRootFiles":  [
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\restore-network-inside-win11-pro-guest.bat",
+                                  "Name":  "restore-network-inside-win11-pro-guest.bat",
+                                  "Length":  1117,
+                                  "LastWriteTime":  "\/Date(1779455769146)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\restore-win11-pro-vmware-network-host.bat",
+                                  "Name":  "restore-win11-pro-vmware-network-host.bat",
+                                  "Length":  1542,
+                                  "LastWriteTime":  "\/Date(1779455782173)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\vmware-services-after-elevated.txt",
+                                  "Name":  "vmware-services-after-elevated.txt",
+                                  "Length":  201,
+                                  "LastWriteTime":  "\/Date(1778956335435)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-codex-ipconfig.txt",
+                                  "Name":  "win11-codex-ipconfig.txt",
+                                  "Length":  2332,
+                                  "LastWriteTime":  "\/Date(1778956275684)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-codex-network_diag_before.txt",
+                                  "Name":  "win11-codex-network_diag_before.txt",
+                                  "Length":  3058,
+                                  "LastWriteTime":  "\/Date(1778956299484)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-codex-network_final_verify.txt",
+                                  "Name":  "win11-codex-network_final_verify.txt",
+                                  "Length":  5127,
+                                  "LastWriteTime":  "\/Date(1779455886535)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-codex-network_fix_after.txt",
+                                  "Name":  "win11-codex-network_fix_after.txt",
+                                  "Length":  1430,
+                                  "LastWriteTime":  "\/Date(1778956366488)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-codex-network_http_verify.txt",
+                                  "Name":  "win11-codex-network_http_verify.txt",
+                                  "Length":  740,
+                                  "LastWriteTime":  "\/Date(1778956700219)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-codex-network_static_test.txt",
+                                  "Name":  "win11-codex-network_static_test.txt",
+                                  "Length":  3400,
+                                  "LastWriteTime":  "\/Date(1778956503058)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-codex-skill-probe.json",
+                                  "Name":  "win11-codex-skill-probe.json",
+                                  "Length":  8214,
+                                  "LastWriteTime":  "\/Date(1778957054187)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-pro-network_final_verify.txt",
+                                  "Name":  "win11-pro-network_final_verify.txt",
+                                  "Length":  4789,
+                                  "LastWriteTime":  "\/Date(1778958345385)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-pro-network_probe.json",
+                                  "Name":  "win11-pro-network_probe.json",
+                                  "Length":  8018,
+                                  "LastWriteTime":  "\/Date(1778958271783)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-pro-network_repair.json",
+                                  "Name":  "win11-pro-network_repair.json",
+                                  "Length":  11956,
+                                  "LastWriteTime":  "\/Date(1778958346099)\/"
+                              },
+                              {
+                                  "FullName":  "C:\\Users\\QF100\\Documents\\New project\\win11-pro-network_repair_2026-05-22.json",
+                                  "Name":  "win11-pro-network_repair_2026-05-22.json",
+                                  "Length":  11862,
+                                  "LastWriteTime":  "\/Date(1779455887957)\/"
+                              }
+                          ],
+    "copiedFileCount":  181,
+    "skillCount":  18,
+    "knowledgeFileCount":  129,
+    "copiedFiles":  [
+                        {
+                            "sourceRelative":  ".gitignore",
+                            "targetRelative":  ".gitignore",
+                            "reason":  "root-entry-file",
+                            "bytes":  364,
+                            "sha256":  "4EBE0722318047D487AE6445A685E9437157A675ACEAAAAE621BD9516FDE29A8"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\README.md",
+                            "targetRelative":  "200smart-V28\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  2840,
+                            "sha256":  "FABE8F30CA2077B43532552998CC39C835B01E25489A458FF793E041525F873F"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\scripts\\install-skill.ps1",
+                            "targetRelative":  "200smart-V28\\scripts\\install-skill.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1098,
+                            "sha256":  "6F3B3782FBDC6C801F17E4BE8D29BBC03802796FE8A4EC83FA6C6E7F721FF607"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\scripts\\smoke-test-skill.ps1",
+                            "targetRelative":  "200smart-V28\\scripts\\smoke-test-skill.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1650,
+                            "sha256":  "84FC2ECD61FFB434FC1B12EB9650A78E7CF1DB39D996BE8FC57398E23F7F67B2"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\agents\\openai.yaml",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  435,
+                            "sha256":  "50D8D06D08618FE034D132150D1D9FD1B542FC70FA27C583790863D2D82F044C"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\assets\\bag-pulse-dust-collector-4bags-ob1.awl",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\assets\\bag-pulse-dust-collector-4bags-ob1.awl",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3452,
+                            "sha256":  "A44E3B617E7365710E03CFC31090E289A95C55A179BC79E33168BA6E51641704"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\references\\bag-pulse-dust-collector-4bags.md",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\references\\bag-pulse-dust-collector-4bags.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2620,
+                            "sha256":  "1AEBC39E85009052D51D2B0AEA902627BF9333AFF5D29C0799752F63E27178BF"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\references\\troubleshooting.md",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\references\\troubleshooting.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2612,
+                            "sha256":  "23457512957FF2E92263A28D1A752DFC385000B60E17D7F7E33CC0D03D318BCD"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\capture_200smart_window.ps1",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\capture_200smart_window.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  315,
+                            "sha256":  "0FDAD9029012585362F7CCD1D17A4B0068E95B86C76C2E8D552242DF9DBD20F8"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\export_active_block_200smart_v28.ps1",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\export_active_block_200smart_v28.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1678,
+                            "sha256":  "D0C2F2C9C4DD4876F6E93EFEA5A215BC325E5EBA185332DB9124EBA81810AB09"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\find_open_200smart_process.ps1",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\find_open_200smart_process.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  386,
+                            "sha256":  "2690BC599CA2032E97EF7C0BBA3EBF511E78C4CB36681CE7039001725D64EDCF"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\import_active_block_and_compile_200smart_v28.ps1",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\import_active_block_and_compile_200smart_v28.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2426,
+                            "sha256":  "E1A96748BAF39EA7EE4F52BA25C14528345B1B167D1935F92A6CCFE8F8C4FE59"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\import_and_compile_200smart_v28.ps1",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\import_and_compile_200smart_v28.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3878,
+                            "sha256":  "1E6E711BAF1607356B9456051EE434119F00442E937C57E77E2827526AA85A27"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\mwsmart_v28_common.ps1",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\mwsmart_v28_common.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  8150,
+                            "sha256":  "58FF6491E6B1273DFF601F027C786D76FE4585B8209B7AEEC7397F1514F143F5"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\prepare_200smart_awl_file.ps1",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\prepare_200smart_awl_file.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1960,
+                            "sha256":  "BA12075F5A0D6AEC6757C28005444CD8E21D69C8703CA3C60FEDA9C17542F19A"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\read_200smart_output_window.ps1",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\scripts\\read_200smart_output_window.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  71,
+                            "sha256":  "7685229446F0FD42AAA70F59F3334ADF736B918BB8E501357C60ACC7B152E370"
+                        },
+                        {
+                            "sourceRelative":  "200smart-V28\\skills\\s7-200smart\\SKILL.md",
+                            "targetRelative":  "200smart-V28\\skills\\s7-200smart\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  4258,
+                            "sha256":  "F3304046D9E48E857B42CF2373DC2617E95A2BC92F32CCB29F109C0DAC982905"
+                        },
+                        {
+                            "sourceRelative":  "200SMART-V30\\README.md",
+                            "targetRelative":  "200SMART-V30\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  271,
+                            "sha256":  "77E0F2AC17F006ED7EC4865B678229941CF0FFE7A83156959F87BC7DF8DC8E22"
+                        },
+                        {
+                            "sourceRelative":  "Aspen-Exchanger-V11\\README.md",
+                            "targetRelative":  "Aspen-Exchanger-V11\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  1620,
+                            "sha256":  "BDAE8199CFFA5E0DB0630BF9EB676C2621299F5C7D723BE271385F4F80BC459D"
+                        },
+                        {
+                            "sourceRelative":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\agents\\openai.yaml",
+                            "targetRelative":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  255,
+                            "sha256":  "1A455A966C077F7157581D4C22D1B934723B98474903328F8C66156FF7FA8BE1"
+                        },
+                        {
+                            "sourceRelative":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\scripts\\run_shell_tube_sample.py",
+                            "targetRelative":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\scripts\\run_shell_tube_sample.py",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  5736,
+                            "sha256":  "33D47BFC6D5B6EFFF7DBFD6A8839DADA8E7C3370BACC6F45AC61C04522D2B323"
+                        },
+                        {
+                            "sourceRelative":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\SKILL.md",
+                            "targetRelative":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2752,
+                            "sha256":  "26476AC6915E0B427E079302A8776F3A3F07A8323067955B90E1031F9E58CB3E"
+                        },
+                        {
+                            "sourceRelative":  "AutoCAD-2026\\README.md",
+                            "targetRelative":  "AutoCAD-2026\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  828,
+                            "sha256":  "051CC54BDA66543ECD7A5300FBE32B4DAED7F1E1A9EA898C85368BC9F5E4EE0F"
+                        },
+                        {
+                            "sourceRelative":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\agents\\openai.yaml",
+                            "targetRelative":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  249,
+                            "sha256":  "16C3B7BB6B38357DB132DBB7BDB26DFA8DEBD14119E348959F622C8C1283F4BC"
+                        },
+                        {
+                            "sourceRelative":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\scripts\\draw-square-in-open-autocad.ps1",
+                            "targetRelative":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\scripts\\draw-square-in-open-autocad.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1936,
+                            "sha256":  "38B87A50004D0F835DB7B5CD74240520DA9F7BB8969EDB960F3F3FD86EEB82CC"
+                        },
+                        {
+                            "sourceRelative":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\SKILL.md",
+                            "targetRelative":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2392,
+                            "sha256":  "830330F7AEA334718A08B92E153FA32765BC9B1D3ED7C7E0572FF1E44AF58CE8"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\appendix_summary.csv",
+                            "targetRelative":  "docs\\appendices\\appendix_summary.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  106,
+                            "sha256":  "B751BA6BEEAE6D66AB127523EEFC66B0EEDB9A3FADB47211C81D96F1371E4EEA"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\plc_aiqm_scaled_points.csv",
+                            "targetRelative":  "docs\\appendices\\plc_aiqm_scaled_points.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  2138,
+                            "sha256":  "D238D404E98D171A224EF80E5A1366DDAC91C3AAC844B9DF473A9EF9244E5B77"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\plc_alarm_points.csv",
+                            "targetRelative":  "docs\\appendices\\plc_alarm_points.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  10771,
+                            "sha256":  "532FD5923E28D13974D3E473FDDC90D3BA7CA3A5FCF1AFEB9079A20E2321F6C9"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\plc_analog_input_map.csv",
+                            "targetRelative":  "docs\\appendices\\plc_analog_input_map.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1010,
+                            "sha256":  "96372D9F01855C003AA1FFA4B4AE12209A63B18C6FB91E80F048BC9C82DFABC3"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\plc_analog_output_map.csv",
+                            "targetRelative":  "docs\\appendices\\plc_analog_output_map.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  263,
+                            "sha256":  "76BCB222F0CDDDE868CA88C747CDD4D9F34238AEF952742B62945B55071BCD85"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\plc_digital_input_map.csv",
+                            "targetRelative":  "docs\\appendices\\plc_digital_input_map.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  2393,
+                            "sha256":  "5669856945D4B70AD84E925FDE2A9F76B0D13F80E431338867C73A95377BE05A"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\plc_digital_output_map.csv",
+                            "targetRelative":  "docs\\appendices\\plc_digital_output_map.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3476,
+                            "sha256":  "35367527AA68CF0DEB3BE05F9C42D1B06816C03506C8E83914504A58D7DF594B"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\plc_iom_symbolic_points.csv",
+                            "targetRelative":  "docs\\appendices\\plc_iom_symbolic_points.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  10128,
+                            "sha256":  "87669BCC0824581EC8624436E9EF1BAD60909A7252E1295ED924ED57FEFAD8C1"
+                        },
+                        {
+                            "sourceRelative":  "docs\\appendices\\plc_m_command_points.csv",
+                            "targetRelative":  "docs\\appendices\\plc_m_command_points.csv",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  8498,
+                            "sha256":  "0F5A6F000E896B2086AF6EA68F74EDB2EADA3EDFD88A6B600A1420FB99C0B355"
+                        },
+                        {
+                            "sourceRelative":  "docs\\BagPulseDustCollector_200SMART_Readme.md",
+                            "targetRelative":  "docs\\BagPulseDustCollector_200SMART_Readme.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3267,
+                            "sha256":  "E404964C2B45E93BFA50DCDC0DB68E1B991EA78DFE9A0688F3E1511FD2CAD6AE"
+                        },
+                        {
+                            "sourceRelative":  "docs\\GLOBAL_SKILL_KB_INDEX.md",
+                            "targetRelative":  "docs\\GLOBAL_SKILL_KB_INDEX.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3776,
+                            "sha256":  "034B320351C084EB5009CF4B103664DA0DF52A4964CFDA55E9C98DCE9CF3E64A"
+                        },
+                        {
+                            "sourceRelative":  "docs\\TIA_V17_闭路循环喷雾干燥机操作说明书.md",
+                            "targetRelative":  "docs\\TIA_V17_闭路循环喷雾干燥机操作说明书.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  24602,
+                            "sha256":  "BED83FAB9946B02AD05EA5BE42299760E911338F71FA37D73D6D834240B3C9F3"
+                        },
+                        {
+                            "sourceRelative":  "docs\\TIA_V17_喷雾干燥机操作步骤速查版.md",
+                            "targetRelative":  "docs\\TIA_V17_喷雾干燥机操作步骤速查版.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  10031,
+                            "sha256":  "A935AEC171F668CA5621CF05EA6FFADF6BE2D6748ACDEEF90A028EB639044B64"
+                        },
+                        {
+                            "sourceRelative":  "docs\\tia_vip2_archive_log_README.md",
+                            "targetRelative":  "docs\\tia_vip2_archive_log_README.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  2066,
+                            "sha256":  "4A85696BF2191A02B2340765192747725E7F5CAEF3912C3F5750C3F5927CE9C7"
+                        },
+                        {
+                            "sourceRelative":  "Eplan-V29\\README.md",
+                            "targetRelative":  "Eplan-V29\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  1887,
+                            "sha256":  "E2F9B96C280445526956D45DEB136D8B053D1BC33062182D8E4D2EE4A1BF68E1"
+                        },
+                        {
+                            "sourceRelative":  "Eplan-V29\\scripts\\export-open-eplan-io.ps1",
+                            "targetRelative":  "Eplan-V29\\scripts\\export-open-eplan-io.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  546,
+                            "sha256":  "19A76484524DC67C51918A916611305423DB4BC4CB2B426C264FE8A927F60F50"
+                        },
+                        {
+                            "sourceRelative":  "Eplan-V29\\scripts\\install-skill-to-codex-home.ps1",
+                            "targetRelative":  "Eplan-V29\\scripts\\install-skill-to-codex-home.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1083,
+                            "sha256":  "243CEFE2C0F3782242AD47051F3D7B82323A653D79CD06B7F61AC98A144B3D57"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\README.md",
+                            "targetRelative":  "Hmismart-V5\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  604,
+                            "sha256":  "4DCFC417C1FCF13158D6F9EC17044EFE821378809EB8FC4A95BC57D37DC0F04C"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\agents\\openai.yaml",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  314,
+                            "sha256":  "3F81F18E7F4B7255F28B762260E88DFDE746F79D3F78478735CC6E9E07E3C37E"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\references\\cache-layout.md",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\references\\cache-layout.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  868,
+                            "sha256":  "903F9212A9B8DEFFC0A860150390AD58DAB1EB96735DD2CCFF041D6D239D54F0"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\references\\variable-lookup.md",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\references\\variable-lookup.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  981,
+                            "sha256":  "2808A1E8AB2936A6DE04BDE812ACD5E076E508DD9FD8C14330393C2C8F481664"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\capture-wincc-smart-window.ps1",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\capture-wincc-smart-window.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  510,
+                            "sha256":  "779F9DF79D45A748EA50F54B22C63FD3A683E758349AA10BCC1D808BCB1B2344"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\find-open-wincc-smart-process.ps1",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\find-open-wincc-smart-process.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  980,
+                            "sha256":  "A2E8472FE395A667CFF21B284B4934702762236E2C597E0CC3B6E67F02B33629"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\inspect-wincc-smart-session.ps1",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\inspect-wincc-smart-session.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1508,
+                            "sha256":  "9E10C9F12192668BAD2596C82D8A09B37096465D57F722227516B985664013F9"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\lib-wincc-smart.ps1",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\lib-wincc-smart.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  6125,
+                            "sha256":  "DACB2D36B28C2B97DC3D624B4D58F6121EB6560E3728B0358D29098FD0B5C42F"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\move-wincc-smart-window.ps1",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\scripts\\move-wincc-smart-window.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  755,
+                            "sha256":  "CEAC45F463E8AC12226D1421269483C54DA8DFA8C12B78B49999238F366909C4"
+                        },
+                        {
+                            "sourceRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\SKILL.md",
+                            "targetRelative":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3627,
+                            "sha256":  "3776D87BD90C033275213DE920E6326854B4A395830BB5531D7EA373D2D8B225"
+                        },
+                        {
+                            "sourceRelative":  "insert-weather-into-word\\agents\\openai.yaml",
+                            "targetRelative":  "insert-weather-into-word\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  280,
+                            "sha256":  "45397153A994C375346B984562DCE4AF9047D5716229A426A256EE70CB23B1AE"
+                        },
+                        {
+                            "sourceRelative":  "insert-weather-into-word\\scripts\\insert-into-active-word.ps1",
+                            "targetRelative":  "insert-weather-into-word\\scripts\\insert-into-active-word.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  391,
+                            "sha256":  "06805DC4765B2CC294ED6953F667AEAC401F4B605F639395223FDC9AD7B512CC"
+                        },
+                        {
+                            "sourceRelative":  "insert-weather-into-word\\SKILL.md",
+                            "targetRelative":  "insert-weather-into-word\\SKILL.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  2833,
+                            "sha256":  "665F0C725A3723B02780CD30F6743D290B26E25F9D466FF0AB7A3017EA9A493A"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\README.md",
+                            "targetRelative":  "office-repo\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  2217,
+                            "sha256":  "B49DEBB2C4FC42B40E4722BCCD8C3A235E0C93ADCD09EC1CB3378D2A351BBC34"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\excel-psychrometric-tool\\agents\\openai.yaml",
+                            "targetRelative":  "office-repo\\skills\\excel-psychrometric-tool\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  218,
+                            "sha256":  "CB546E0029C0AEC8B6F05E9B23A88488EF2D3397B182F4F93E7669F75C8A5143"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\excel-psychrometric-tool\\scripts\\build_excel_psychrometric_tool.ps1",
+                            "targetRelative":  "office-repo\\skills\\excel-psychrometric-tool\\scripts\\build_excel_psychrometric_tool.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  11169,
+                            "sha256":  "05DD68DEBBFB6D94FD78E8D7B67188DFE00FB94D9C220764265ED36DCA13B419"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\excel-psychrometric-tool\\SKILL.md",
+                            "targetRelative":  "office-repo\\skills\\excel-psychrometric-tool\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3054,
+                            "sha256":  "1DA9874637E4261EBB7AF897CC0853A7764F178963763508A8C5BD40C194F847"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\office-desktop-assistant\\agents\\openai.yaml",
+                            "targetRelative":  "office-repo\\skills\\office-desktop-assistant\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  260,
+                            "sha256":  "FB1D16CAC1BBDCDFDFEBE4A036AD4438D11500FCAB2428DC7F9AF12CBD3CDE07"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\office-desktop-assistant\\references\\payload-shapes.md",
+                            "targetRelative":  "office-repo\\skills\\office-desktop-assistant\\references\\payload-shapes.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  866,
+                            "sha256":  "D5D940F7E2926061662DD17AAE0B511EFA02572BCA8E50A9B2BB8143AA44D5A3"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\office-desktop-assistant\\scripts\\insert-into-active-word.ps1",
+                            "targetRelative":  "office-repo\\skills\\office-desktop-assistant\\scripts\\insert-into-active-word.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  616,
+                            "sha256":  "88F93583EE1545A24689DF0E1288769BB93ED6B753B036506F538494CC24A477"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\office-desktop-assistant\\scripts\\new-excel-table.ps1",
+                            "targetRelative":  "office-repo\\skills\\office-desktop-assistant\\scripts\\new-excel-table.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  4429,
+                            "sha256":  "26497932FDA88E8AB8EE330C8D7E087037F2F4E7194BB9C99C32625A85463AAF"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\office-desktop-assistant\\scripts\\new-word-document.ps1",
+                            "targetRelative":  "office-repo\\skills\\office-desktop-assistant\\scripts\\new-word-document.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1743,
+                            "sha256":  "E42332F8EEC99C019824631821942B498EB7A70AE4E8E42E44F36DCA7218FB84"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\office-desktop-assistant\\scripts\\office-common.ps1",
+                            "targetRelative":  "office-repo\\skills\\office-desktop-assistant\\scripts\\office-common.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1910,
+                            "sha256":  "AB75A0009B894F3C53BC62AFB4C691181BA56F931FD2E59284B66AB067A13132"
+                        },
+                        {
+                            "sourceRelative":  "office-repo\\skills\\office-desktop-assistant\\SKILL.md",
+                            "targetRelative":  "office-repo\\skills\\office-desktop-assistant\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3308,
+                            "sha256":  "9E9B2C1C3DD0D7448285A67EF1E7D20B4FB03BF1E93F94B0DF65AEF1AD3F4273"
+                        },
+                        {
+                            "sourceRelative":  "Photoshop-2024\\README.md",
+                            "targetRelative":  "Photoshop-2024\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  1688,
+                            "sha256":  "11F2DB4AE62C3A0E1A5ADB39796D6CC6A920342DB89995A6DBEA99A4668FAACA"
+                        },
+                        {
+                            "sourceRelative":  "Photoshop-2024\\scripts\\install-skill.ps1",
+                            "targetRelative":  "Photoshop-2024\\scripts\\install-skill.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1378,
+                            "sha256":  "AFBE78AC76285FDA3676A30C57CB1C446F94F4A332B25680C7B3064DE82E1E3F"
+                        },
+                        {
+                            "sourceRelative":  "Photoshop-2024\\scripts\\smoke-test.ps1",
+                            "targetRelative":  "Photoshop-2024\\scripts\\smoke-test.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1511,
+                            "sha256":  "4EAA833D429728909A9C6DB87F6662C18158A30AED0AEBAA6733CEBF058359DE"
+                        },
+                        {
+                            "sourceRelative":  "Photoshop-2024\\skills\\photoshop-cutout\\agents\\openai.yaml",
+                            "targetRelative":  "Photoshop-2024\\skills\\photoshop-cutout\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  370,
+                            "sha256":  "484F6D839D2CE0A9EAC7514AA8258ABFC69625415F50C1336C08F8E63F6A5882"
+                        },
+                        {
+                            "sourceRelative":  "Photoshop-2024\\skills\\photoshop-cutout\\references\\troubleshooting.md",
+                            "targetRelative":  "Photoshop-2024\\skills\\photoshop-cutout\\references\\troubleshooting.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1408,
+                            "sha256":  "49A3F2A75BF72642443414013806388224F2BC31F367D1945E777180DB71FC7E"
+                        },
+                        {
+                            "sourceRelative":  "Photoshop-2024\\skills\\photoshop-cutout\\scripts\\photoshop-cutout.ps1",
+                            "targetRelative":  "Photoshop-2024\\skills\\photoshop-cutout\\scripts\\photoshop-cutout.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  11967,
+                            "sha256":  "B5D2DFC1AA650E19C2C3A3187077919CD860F1EBB178160B0FCD6D81DD74867B"
+                        },
+                        {
+                            "sourceRelative":  "Photoshop-2024\\skills\\photoshop-cutout\\SKILL.md",
+                            "targetRelative":  "Photoshop-2024\\skills\\photoshop-cutout\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  4114,
+                            "sha256":  "FFC3E423A0144D0447EAAD3A2609421DB00B2921DB3595080863CF244FA629D1"
+                        },
+                        {
+                            "sourceRelative":  "README.md",
+                            "targetRelative":  "README.md",
+                            "reason":  "root-entry-file",
+                            "bytes":  1598,
+                            "sha256":  "B5B345567C9293B771C0AE76CF9167D46799E4D29B8D6431471E68F8AC834793"
+                        },
+                        {
+                            "sourceRelative":  "scripts\\audit-project-cleanliness.ps1",
+                            "targetRelative":  "scripts\\audit-project-cleanliness.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  981,
+                            "sha256":  "5D88E1FBA08646DA6D2009CAF132C775875A6ADD36DFC36ED8290F7C4203EF33"
+                        },
+                        {
+                            "sourceRelative":  "scripts\\generate_tia_manual_appendices.ps1",
+                            "targetRelative":  "scripts\\generate_tia_manual_appendices.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  6192,
+                            "sha256":  "F4D7CF7DE43EAF44F9C1995CCFFCB05CB661A78D2986F51548E369467840B20C"
+                        },
+                        {
+                            "sourceRelative":  "scripts\\solidworks_active_part_probe.vbs",
+                            "targetRelative":  "scripts\\solidworks_active_part_probe.vbs",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3210,
+                            "sha256":  "C2D553A7E54EE3D06FE8D7D0685799CAB91D17CCE83D375818DB42A70CDD82D0"
+                        },
+                        {
+                            "sourceRelative":  "scripts\\solidworks_selected_face_area.vbs",
+                            "targetRelative":  "scripts\\solidworks_selected_face_area.vbs",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1574,
+                            "sha256":  "CB19F3E39059C7C0B339A54BD768747258D1EC3D6B1CB5D960B227C36367E475"
+                        },
+                        {
+                            "sourceRelative":  "skills\\aspen-spray-dryer-reader\\agents\\openai.yaml",
+                            "targetRelative":  "skills\\aspen-spray-dryer-reader\\agents\\openai.yaml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  279,
+                            "sha256":  "A2248AD5F125E009FD73278CF7F0155D2A45F3EF65DDEB4AE6F31F657B5FB239"
+                        },
+                        {
+                            "sourceRelative":  "skills\\aspen-spray-dryer-reader\\scripts\\capture_aspen_window.ps1",
+                            "targetRelative":  "skills\\aspen-spray-dryer-reader\\scripts\\capture_aspen_window.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1919,
+                            "sha256":  "6755A15C24E0CCAEF08A2565ECE57FB36B70F279CA243B5A3D6DCF447282BEFD"
+                        },
+                        {
+                            "sourceRelative":  "skills\\aspen-spray-dryer-reader\\scripts\\find_open_aspen_process.ps1",
+                            "targetRelative":  "skills\\aspen-spray-dryer-reader\\scripts\\find_open_aspen_process.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  936,
+                            "sha256":  "7B60B554C9FE01332DEB1005937679FA9C9B3CA0D862460EF695F6F144EB6AB0"
+                        },
+                        {
+                            "sourceRelative":  "skills\\aspen-spray-dryer-reader\\scripts\\search_aspen_ui_text.ps1",
+                            "targetRelative":  "skills\\aspen-spray-dryer-reader\\scripts\\search_aspen_ui_text.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1944,
+                            "sha256":  "E739381045835B0FE932F31615FF129C1024916FB9C9647E059D6C84A0A1FD41"
+                        },
+                        {
+                            "sourceRelative":  "skills\\aspen-spray-dryer-reader\\SKILL.md",
+                            "targetRelative":  "skills\\aspen-spray-dryer-reader\\SKILL.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3986,
+                            "sha256":  "89982A48C5281C00CCEB0671B6E9E5D6EC151E921C43AD0E2F643A82177CB870"
+                        },
+                        {
+                            "sourceRelative":  "skills\\eplan-io-closed-loop\\agents\\openai.yaml",
+                            "targetRelative":  "skills\\eplan-io-closed-loop\\agents\\openai.yaml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  263,
+                            "sha256":  "6AED3219B57CCE34609FA6E2A3A290D7B3EB33293A8E91F6EB8D38238C27CC0D"
+                        },
+                        {
+                            "sourceRelative":  "skills\\eplan-io-closed-loop\\scripts\\export-eplan-io.ps1",
+                            "targetRelative":  "skills\\eplan-io-closed-loop\\scripts\\export-eplan-io.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  7790,
+                            "sha256":  "53D048A79311243FFEE62343873DD30CE855890ACDA9B1AF87E8CEEB3ED826E9"
+                        },
+                        {
+                            "sourceRelative":  "skills\\eplan-io-closed-loop\\scripts\\find-open-eplan-project.ps1",
+                            "targetRelative":  "skills\\eplan-io-closed-loop\\scripts\\find-open-eplan-project.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1364,
+                            "sha256":  "DD53C358772B5F5E5F8F342204CFDABC04904C8857A0376BF8F34A0F6672FCBE"
+                        },
+                        {
+                            "sourceRelative":  "skills\\eplan-io-closed-loop\\scripts\\run-open-project-io-export.ps1",
+                            "targetRelative":  "skills\\eplan-io-closed-loop\\scripts\\run-open-project-io-export.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1449,
+                            "sha256":  "EFE56179A9E31D849D0C5953748B404D0FFBADDACB902EF209442F651CBCE19F"
+                        },
+                        {
+                            "sourceRelative":  "skills\\eplan-io-closed-loop\\SKILL.md",
+                            "targetRelative":  "skills\\eplan-io-closed-loop\\SKILL.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  4282,
+                            "sha256":  "8BE8528CAC588F40E05B9245532ED4223454B98B8431FA9DCE051808944448A4"
+                        },
+                        {
+                            "sourceRelative":  "skills\\excel-psychrometric-tool\\agents\\openai.yaml",
+                            "targetRelative":  "skills\\excel-psychrometric-tool\\agents\\openai.yaml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  218,
+                            "sha256":  "CB546E0029C0AEC8B6F05E9B23A88488EF2D3397B182F4F93E7669F75C8A5143"
+                        },
+                        {
+                            "sourceRelative":  "skills\\excel-psychrometric-tool\\scripts\\build_excel_psychrometric_tool.ps1",
+                            "targetRelative":  "skills\\excel-psychrometric-tool\\scripts\\build_excel_psychrometric_tool.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  11169,
+                            "sha256":  "05DD68DEBBFB6D94FD78E8D7B67188DFE00FB94D9C220764265ED36DCA13B419"
+                        },
+                        {
+                            "sourceRelative":  "skills\\excel-psychrometric-tool\\SKILL.md",
+                            "targetRelative":  "skills\\excel-psychrometric-tool\\SKILL.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3054,
+                            "sha256":  "1DA9874637E4261EBB7AF897CC0853A7764F178963763508A8C5BD40C194F847"
+                        },
+                        {
+                            "sourceRelative":  "skills\\README.md",
+                            "targetRelative":  "skills\\README.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1125,
+                            "sha256":  "45CBF1A29CD12356BF5B41AC2D856F58BAA4D1CE0A5DE462E8D01B8E9AD9BCAF"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\agents\\openai.yaml",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\agents\\openai.yaml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  333,
+                            "sha256":  "202BB3B38050075E194DC3FB0A1178D998A6E56CBA913D53702D9E8C102FD8DC"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_Cycle_3s.xml",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_Cycle_3s.xml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  937,
+                            "sha256":  "03554AABF4EBB1FD61AAB53FA0E83CF037CC7F2AB4CFC2175FD83A340E012E3D"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_GraphicList_Empty.xml",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_GraphicList_Empty.xml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  748,
+                            "sha256":  "C2ECC7A60B5470FD2F033E42980A54641342AA493DA93A7BBC95ACBCB312C950"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_TextList_Status.xml",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_TextList_Status.xml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  2247,
+                            "sha256":  "6CC6FF8F7DF130416D0EF69CD05A97664AADA32F07EA6515A16D747A0F99B51C"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_VBFunction_Loop.xml",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_VBFunction_Loop.xml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1011,
+                            "sha256":  "AE2E3B4CC2A6A66FFC7291B12E26F075EEC3A0EC3124DA9B30747AEF07060F3F"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_VBS_Tags.xml",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_VBS_Tags.xml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  5741,
+                            "sha256":  "49134A5822EC171AC599DF1C18C771C437A66835E6EF4BD566FAAF94359FAEFE"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-screen-templates\\hmi_import_Codex_Button_Test.xml",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-screen-templates\\hmi_import_Codex_Button_Test.xml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  5682,
+                            "sha256":  "D7E50FD9E3CCD9C89EDBEF74BC3FD629DBFF0F29D9126AFE034589811B34D549"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-screen-templates\\hmi_import_Codex_Popup_500x500.xml",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\assets\\hmi-screen-templates\\hmi_import_Codex_Popup_500x500.xml",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3096,
+                            "sha256":  "8B446431ADE0454CC2F9D53DCD75AE74AD646C3A0B459EBC0127B56F23D3F96C"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\default-io-map.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\default-io-map.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1125,
+                            "sha256":  "90A6DF83EDF79811F2EB5A751F15CC16E301941792DB9B1BB8BC209A5BEAAD33"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\generated-objects.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\generated-objects.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  1181,
+                            "sha256":  "E10E6E7211235CA9F122F498921A358974167A078F09F6C3A9B32526FFBB510E"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-advanced-objects.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-advanced-objects.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  4899,
+                            "sha256":  "4BB739296ECFC0330949FE9D24A7179BB863C4FD7F5A1E11EFE5932ADE302FD8"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-data-record-audit-vb.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-data-record-audit-vb.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  4112,
+                            "sha256":  "1373A85926DD329EF021915E0EA01B84DBDA6ACD1AF0FCF55738A81A50EE590F"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-plc-linked-tags.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-plc-linked-tags.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3131,
+                            "sha256":  "ED2C8F214ADFED99AEDBF81541D73CCAF2CE1D6532EC9637066E8C36F9069736"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-popup-sim-800x800.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-popup-sim-800x800.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  7273,
+                            "sha256":  "79B07AC50FA1F8BEA6C45A03A8AD04EE32667312B189A53501DD02A19CAA93D6"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-screen-popup-import.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-screen-popup-import.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  2999,
+                            "sha256":  "6C53C5D875AD7C2EFCC50C8643180CDD4E0D73A6EB0E7B2A675EA56AADEC5243"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-structured-tag-naming.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\hmi-structured-tag-naming.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  2756,
+                            "sha256":  "45BF25811C2E070BC903B62E216C20FAA18BD4C17961E4657365A78487F3656D"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\tia-v17-shortcuts.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\tia-v17-shortcuts.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3450,
+                            "sha256":  "886E684DB0682589FC53F396BDC80C065699A53A780729E5B58E09BB279BC60D"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\wincc-rtpro-data-record-vb.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\wincc-rtpro-data-record-vb.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  7269,
+                            "sha256":  "61429B8B022A823295A3B9E753E6DCA41699D12AEFC15291346E5DC853F807B6"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\references\\wincc-rt-professional-scripts.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\references\\wincc-rt-professional-scripts.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3770,
+                            "sha256":  "6F1CD2FEB92CC54749DDCE2CB47BC6E854EADDD8BF933BF6E45540A83DB1E21F"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\add-data1-inlet-temp-p.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\add-data1-inlet-temp-p.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  11515,
+                            "sha256":  "0B4927E7CD78A2D133D62FEC7BCDB9829BDD9A51410BB8278D1A0CF8153D9B2E"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\compile-current-hmi-target.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\compile-current-hmi-target.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3485,
+                            "sha256":  "5CBD763D2C8D34CBD0AB59054FB277A512101F50D7EC3CFEAF0496CA8AB4B040"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\compile-rtpro-hmi-device.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\compile-rtpro-hmi-device.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  2584,
+                            "sha256":  "D6CBCE69DCEFECA1976C100A0C8B0018068269CFA7EA73F918E38FCB7D748B2D"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\create-popup-sim-visual-screen.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\create-popup-sim-visual-screen.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  32762,
+                            "sha256":  "3AAC4606EFEBA779D86761CFE2213F92327CAA9AEE4BEB9DA5676554075B3F52"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\export-hmi-screens-and-tags.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\export-hmi-screens-and-tags.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  4329,
+                            "sha256":  "0BF30BAA8B6DCE77973F5B60DEA604B0CB9347F011B0240DF122DF56F8A1A035"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\export-hmi-tag-table.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\export-hmi-tag-table.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3284,
+                            "sha256":  "AE91FEBD08FED4D9404012FF9044AABC2638CCCA00DAB18B9C7BF164E8493362"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\export-rtpro-script-snapshot.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\export-rtpro-script-snapshot.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  2034,
+                            "sha256":  "76A6DA218CE6C1DB772109719B07BA2E0BDF165214A972556BD9074A459353A5"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-plc-linked-tagset.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-plc-linked-tagset.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  11327,
+                            "sha256":  "4A2C51D1D89FDD46F55244BE4ED039416023C8B8148600DAE8E8808C75AF7E12"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tag.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tag.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  6604,
+                            "sha256":  "820F3DAB8265842AE710F3192593BFB5C3930B8AC456686ACA4E29934A4B7522"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tagset.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tagset.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  10161,
+                            "sha256":  "EE80C7F6E6822B52EC4436B4E6EC938CBED2A21D140BB48588174B1DB91850DE"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-hmi-advanced-loop.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-hmi-advanced-loop.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  8234,
+                            "sha256":  "DD01496F3A8B384D8E3EBE1B41DF66DC355765390BF9D837DFC4620D1AFB7F5F"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-body-export-patch-import.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-body-export-patch-import.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  12517,
+                            "sha256":  "D1074608BF694B1C949205A01B30B945A31CE45282800CA43C9CF53762D0C67E"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-editor-export-patch-import.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-editor-export-patch-import.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  6503,
+                            "sha256":  "164B5C10978705A69BF2C0DF027C0CB55264F884EF42A2E046C4EFC9ADEC09DF"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-regex-body-replace.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\invoke-rtpro-vb-regex-body-replace.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  7891,
+                            "sha256":  "C3C053427499427E945DDA578F09B7A243C72AE787D10DF724554F0D843D67FC"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\new-rtpro-vb-manual-fill-files.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\new-rtpro-vb-manual-fill-files.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  3669,
+                            "sha256":  "AF00E40D70214DE5905AF9190622EB6CE0F4F3D5160DCD2B435D812BDE5A5174"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\scripts\\verify-rtpro-data-record-field.ps1",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\scripts\\verify-rtpro-data-record-field.ps1",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  6178,
+                            "sha256":  "71CF848FE7E10724CCB8E63415505355194B0E768A6D0E02DF266977EAD1A391"
+                        },
+                        {
+                            "sourceRelative":  "skills\\tia-openness-bag-pulse\\SKILL.md",
+                            "targetRelative":  "skills\\tia-openness-bag-pulse\\SKILL.md",
+                            "reason":  "root-reusable-directory",
+                            "bytes":  16414,
+                            "sha256":  "9918BEC6DC580C0CE04B743A2D6459740DC8DE8D8C54B6E37538FDBC3C16F0D9"
+                        },
+                        {
+                            "sourceRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\agents\\openai.yaml",
+                            "targetRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  288,
+                            "sha256":  "AFD6244D980964FDED6136C9C0757F9CAD4D440E26BA6525B08AADC6DB2B376B"
+                        },
+                        {
+                            "sourceRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_active_part_metrics.py",
+                            "targetRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_active_part_metrics.py",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1239,
+                            "sha256":  "E51A933D851096F495CB7260A43C25F74B37BCF301989CCB94B176FC4A698AA4"
+                        },
+                        {
+                            "sourceRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_selected_face_airflow.py",
+                            "targetRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_selected_face_airflow.py",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2238,
+                            "sha256":  "3EF654E4C55EF4AB2686870B94E4C780817E6C6647B9AF864103F29CBC63A1F4"
+                        },
+                        {
+                            "sourceRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_selected_face_metrics.py",
+                            "targetRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\scripts\\solidworks_selected_face_metrics.py",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1308,
+                            "sha256":  "E4AE92186AE0E4B5F7E9C481B07F96AF4EC88240C139C1D259A4621774167CF8"
+                        },
+                        {
+                            "sourceRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\SKILL.md",
+                            "targetRelative":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3515,
+                            "sha256":  "7F0F35BE7CD84BCB3E1B9FE8F8460DEB038F47ACFAEAA24D53DA4058BCF87DA2"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\knowledge\\export_snapshot.txt",
+                            "targetRelative":  "TIA-V17-repo\\knowledge\\export_snapshot.txt",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2650,
+                            "sha256":  "91F8D45A53AB493F08898B33146001694ABBAA69A2D8B4D980D80B9DDDE6CFED"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\knowledge\\import_export_loop.txt",
+                            "targetRelative":  "TIA-V17-repo\\knowledge\\import_export_loop.txt",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  833,
+                            "sha256":  "BCE0A33B8B95DB1815926F937FB6C86581F92290B59D32DDDFB2E282D75026FA"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\knowledge\\tia-v17-hmi-advanced-objects.md",
+                            "targetRelative":  "TIA-V17-repo\\knowledge\\tia-v17-hmi-advanced-objects.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1454,
+                            "sha256":  "FEAC965995CF2B2882BF1AD122832FFB7F5EA4B8A1618C4EF69830B4F9E65487"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\README.md",
+                            "targetRelative":  "TIA-V17-repo\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  1488,
+                            "sha256":  "23F2B2248CECF820E39FAEE55A78DF4B7BBE5910DBD7B345820A29ED46C597F1"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\agents\\openai.yaml",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  333,
+                            "sha256":  "202BB3B38050075E194DC3FB0A1178D998A6E56CBA913D53702D9E8C102FD8DC"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_Cycle_3s.xml",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_Cycle_3s.xml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  937,
+                            "sha256":  "03554AABF4EBB1FD61AAB53FA0E83CF037CC7F2AB4CFC2175FD83A340E012E3D"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_GraphicList_Empty.xml",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_GraphicList_Empty.xml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  748,
+                            "sha256":  "C2ECC7A60B5470FD2F033E42980A54641342AA493DA93A7BBC95ACBCB312C950"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_TextList_Status.xml",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_TextList_Status.xml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2247,
+                            "sha256":  "6CC6FF8F7DF130416D0EF69CD05A97664AADA32F07EA6515A16D747A0F99B51C"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_VBFunction_Loop.xml",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_VBFunction_Loop.xml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1011,
+                            "sha256":  "AE2E3B4CC2A6A66FFC7291B12E26F075EEC3A0EC3124DA9B30747AEF07060F3F"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_VBS_Tags.xml",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-advanced-templates\\Codex_VBS_Tags.xml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  5741,
+                            "sha256":  "49134A5822EC171AC599DF1C18C771C437A66835E6EF4BD566FAAF94359FAEFE"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-screen-templates\\hmi_import_Codex_Button_Test.xml",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-screen-templates\\hmi_import_Codex_Button_Test.xml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  5682,
+                            "sha256":  "D7E50FD9E3CCD9C89EDBEF74BC3FD629DBFF0F29D9126AFE034589811B34D549"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-screen-templates\\hmi_import_Codex_Popup_500x500.xml",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\assets\\hmi-screen-templates\\hmi_import_Codex_Popup_500x500.xml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3096,
+                            "sha256":  "8B446431ADE0454CC2F9D53DCD75AE74AD646C3A0B459EBC0127B56F23D3F96C"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\default-io-map.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\default-io-map.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1125,
+                            "sha256":  "90A6DF83EDF79811F2EB5A751F15CC16E301941792DB9B1BB8BC209A5BEAAD33"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\generated-objects.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\generated-objects.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1181,
+                            "sha256":  "E10E6E7211235CA9F122F498921A358974167A078F09F6C3A9B32526FFBB510E"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-advanced-objects.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-advanced-objects.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  4899,
+                            "sha256":  "4BB739296ECFC0330949FE9D24A7179BB863C4FD7F5A1E11EFE5932ADE302FD8"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-plc-linked-tags.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-plc-linked-tags.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3131,
+                            "sha256":  "ED2C8F214ADFED99AEDBF81541D73CCAF2CE1D6532EC9637066E8C36F9069736"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-popup-sim-800x800.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-popup-sim-800x800.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  7273,
+                            "sha256":  "79B07AC50FA1F8BEA6C45A03A8AD04EE32667312B189A53501DD02A19CAA93D6"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-screen-popup-import.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-screen-popup-import.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2999,
+                            "sha256":  "6C53C5D875AD7C2EFCC50C8643180CDD4E0D73A6EB0E7B2A675EA56AADEC5243"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-structured-tag-naming.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\hmi-structured-tag-naming.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2756,
+                            "sha256":  "45BF25811C2E070BC903B62E216C20FAA18BD4C17961E4657365A78487F3656D"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\tia-v17-shortcuts.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\references\\tia-v17-shortcuts.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3450,
+                            "sha256":  "886E684DB0682589FC53F396BDC80C065699A53A780729E5B58E09BB279BC60D"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\compile-current-hmi-target.ps1",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\compile-current-hmi-target.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3485,
+                            "sha256":  "5CBD763D2C8D34CBD0AB59054FB277A512101F50D7EC3CFEAF0496CA8AB4B040"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\create-popup-sim-visual-screen.ps1",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\create-popup-sim-visual-screen.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  32762,
+                            "sha256":  "3AAC4606EFEBA779D86761CFE2213F92327CAA9AEE4BEB9DA5676554075B3F52"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\export-hmi-tag-table.ps1",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\export-hmi-tag-table.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3284,
+                            "sha256":  "AE91FEBD08FED4D9404012FF9044AABC2638CCCA00DAB18B9C7BF164E8493362"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-plc-linked-tagset.ps1",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-plc-linked-tagset.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  11327,
+                            "sha256":  "4A2C51D1D89FDD46F55244BE4ED039416023C8B8148600DAE8E8808C75AF7E12"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tag.ps1",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tag.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  6604,
+                            "sha256":  "820F3DAB8265842AE710F3192593BFB5C3930B8AC456686ACA4E29934A4B7522"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tagset.ps1",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\import-popup-sim-int-tagset.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  10161,
+                            "sha256":  "EE80C7F6E6822B52EC4436B4E6EC938CBED2A21D140BB48588174B1DB91850DE"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\invoke-hmi-advanced-loop.ps1",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\scripts\\invoke-hmi-advanced-loop.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  8234,
+                            "sha256":  "DD01496F3A8B384D8E3EBE1B41DF66DC355765390BF9D837DFC4620D1AFB7F5F"
+                        },
+                        {
+                            "sourceRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\SKILL.md",
+                            "targetRelative":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  13730,
+                            "sha256":  "16D0633CC392975DE6CD6AEC8B649C198769151EE8FB81D7A8FC3712D1341F82"
+                        },
+                        {
+                            "sourceRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\agents\\openai.yaml",
+                            "targetRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  267,
+                            "sha256":  "67EE67CC353D59B63275179D52EC22E0383645C0740D91B7D66A66363B9E405A"
+                        },
+                        {
+                            "sourceRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\references\\path-and-command-patterns.md",
+                            "targetRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\references\\path-and-command-patterns.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1412,
+                            "sha256":  "E018BDA3950E5B28082F5C64DD92B7BCDF9B94C973B0EA10CFCBFC3AED34E790"
+                        },
+                        {
+                            "sourceRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\invoke-wsl-command.ps1",
+                            "targetRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\invoke-wsl-command.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1491,
+                            "sha256":  "1702B6437B1B4FC8FB7813EA19559A533B6B2EC761A5F7A2001264268E298CE8"
+                        },
+                        {
+                            "sourceRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\smoke-test.ps1",
+                            "targetRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\smoke-test.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1035,
+                            "sha256":  "458EC19EF87ED4A0B59542B51B3601FD91961296031DD6F91CA31047CDA0DEF1"
+                        },
+                        {
+                            "sourceRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\write-file-in-ubuntu.ps1",
+                            "targetRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\scripts\\write-file-in-ubuntu.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1392,
+                            "sha256":  "FF2A7646EB17C6BB1D53A97E3B7B9F32736922F37970594B78E4095BA45187E7"
+                        },
+                        {
+                            "sourceRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\SKILL.md",
+                            "targetRelative":  "Ubuntu\\skills\\wsl-ubuntu-control\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  3347,
+                            "sha256":  "0718B1B868DF685A6BE935F7C02C9CDBC344F65A7391E8E0AC1621F2E6328519"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\README.md",
+                            "targetRelative":  "Wps\\README.md",
+                            "reason":  "software-repo-reusable-file",
+                            "bytes":  1572,
+                            "sha256":  "00878300183BB1A1FB492CB8AEFD5F789845ECC8777C3AB77EDE909342E5861A"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\scripts\\install-skills.ps1",
+                            "targetRelative":  "Wps\\scripts\\install-skills.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1423,
+                            "sha256":  "99FBB25C5E73FB1953454A9258C40B6D71DE08D6738FD89E528061EF8ECFCCE5"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\scripts\\validate-skills.ps1",
+                            "targetRelative":  "Wps\\scripts\\validate-skills.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  876,
+                            "sha256":  "9C0A18A7A17204CA2E1BDA59193952D054CF79BA016BB93D3F116BFE56FCA788"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-excel-case\\agents\\openai.yaml",
+                            "targetRelative":  "Wps\\skills\\wps-excel-case\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  264,
+                            "sha256":  "86940C64CDE7080105317101E03ED889CBBE5F949C8D5F4D49EE6814CF8CC96B"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-excel-case\\references\\case-catalog.md",
+                            "targetRelative":  "Wps\\skills\\wps-excel-case\\references\\case-catalog.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1055,
+                            "sha256":  "00DBB089C00DE471E7B8738DFDAFD760C0EEA16B3575E66E18A79B0430EF3526"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-excel-case\\scripts\\new-wps-excel-case.ps1",
+                            "targetRelative":  "Wps\\skills\\wps-excel-case\\scripts\\new-wps-excel-case.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  13153,
+                            "sha256":  "EBEB138FD68FBD9553510F190EBCF00BC51A42791C088C6DD644ED968F467407"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-excel-case\\SKILL.md",
+                            "targetRelative":  "Wps\\skills\\wps-excel-case\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  2094,
+                            "sha256":  "849315C195E79C326E05536CB0E5A0102AED4D1178F61042130B44971D475EE3"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-word-insert-text\\agents\\openai.yaml",
+                            "targetRelative":  "Wps\\skills\\wps-word-insert-text\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  275,
+                            "sha256":  "271A6F29BBA0DC54443867006AC67E7E112DE5CF82F1F8435DA5E2FAC4C5580F"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-word-insert-text\\scripts\\insert-into-active-word.ps1",
+                            "targetRelative":  "Wps\\skills\\wps-word-insert-text\\scripts\\insert-into-active-word.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1986,
+                            "sha256":  "83EEC029E51A80DDCBB375AB9E250A1D51FBC6C60DBED19A87F7B8CBAEF6A9EE"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-word-insert-text\\SKILL.md",
+                            "targetRelative":  "Wps\\skills\\wps-word-insert-text\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1582,
+                            "sha256":  "E01A403C3FF65BCD216D3BDF5C8227555EE452995460C2ADEA6D36FD1B96D978"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-word-weather\\agents\\openai.yaml",
+                            "targetRelative":  "Wps\\skills\\wps-word-weather\\agents\\openai.yaml",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  286,
+                            "sha256":  "1ED285B2E217D7A043468EE41DBF1B29E134B08459FC8AC8C15261135FB2713A"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-word-weather\\scripts\\insert-into-active-word.ps1",
+                            "targetRelative":  "Wps\\skills\\wps-word-weather\\scripts\\insert-into-active-word.ps1",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1986,
+                            "sha256":  "83EEC029E51A80DDCBB375AB9E250A1D51FBC6C60DBED19A87F7B8CBAEF6A9EE"
+                        },
+                        {
+                            "sourceRelative":  "Wps\\skills\\wps-word-weather\\SKILL.md",
+                            "targetRelative":  "Wps\\skills\\wps-word-weather\\SKILL.md",
+                            "reason":  "software-repo-reusable-directory",
+                            "bytes":  1789,
+                            "sha256":  "0138D6F3DB6CDD3470F5BF816DF85B1615C79EA95418E1FED577E3007E0395A6"
+                        }
+                    ]
+}

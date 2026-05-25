@@ -1,0 +1,128 @@
+﻿[
+    {
+        "name":  "s7-200smart",
+        "sourceType":  "software-repo-skill",
+        "path":  "200smart-V28\\skills\\s7-200smart\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Use when working with Siemens S7-200 SMART or STEP 7-Micro/WIN SMART V2.8 on Windows, especially to import or export active blocks, compile with keyboard shortcuts, verify output-window results, repair AWL encoding issues, or fix subroutine display-name mismatches such as call errors after import."
+    },
+    {
+        "name":  "aspen-edr-shell-tube-verify",
+        "sourceType":  "software-repo-skill",
+        "path":  "Aspen-Exchanger-V11\\skills\\aspen-edr-shell-tube-verify\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Connect to a local Aspen Exchanger Design and Rating V11 window, open a shell-and-tube sample case, rerun it, and capture evidence screenshots on Windows. Use when the user asks to verify Aspen EDR, connect to an already open Aspen EDR session, prove shell-and-tube models can run locally, or quickly validate an Aspen EDR installation before building a custom case."
+    },
+    {
+        "name":  "autocad-mechanical-2026",
+        "sourceType":  "software-repo-skill",
+        "path":  "AutoCAD-2026\\skills\\autocad-mechanical-2026\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Attach to an already open AutoCAD Mechanical 2026 desktop instance on Windows and draw a square in the active drawing through AutoCAD COM automation. Use when the user says AutoCAD Mechanical 2026 is installed and open locally and wants Codex to connect to that running app, inspect the active document, or create a square at a chosen size and origin without relying on manual command-line typing inside AutoCAD."
+    },
+    {
+        "name":  "wincc-flexible-smart-v5",
+        "sourceType":  "software-repo-skill",
+        "path":  "Hmismart-V5\\skills\\wincc-flexible-smart-v5\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Attach to an already-open Siemens WinCC flexible SMART V5 editor on Windows, bring the HmiES window onscreen, inspect the active hmismart project session, capture the live editor window, and help locate HMI tag addresses or registers such as VW, VD, VB, M, I, and Q from the visible variable grid or properties pane. Use when the user says WinCC flexible SMART V5 is installed/open and asks to connect to the app, inspect the current hmismart project, query a variable address like \"TZ閫氶拡\", or form an input/output closed loop against the live editor instead of an offline copy."
+    },
+    {
+        "name":  "insert-weather-into-word",
+        "sourceType":  "software-repo-skill",
+        "path":  "insert-weather-into-word\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Look up current weather for a city or district and insert a concise weather summary into an already open Microsoft Word document. Use when the user asks to type today\u0027s weather into Word, continue on the next line, or add translated weather lines such as Japanese or German into the active Word document."
+    },
+    {
+        "name":  "excel-psychrometric-tool",
+        "sourceType":  "software-repo-skill",
+        "path":  "office-repo\\skills\\excel-psychrometric-tool\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Build or refresh an Excel moist-air calculator workbook that derives the remaining psychrometric properties from any two independent inputs among air temperature, relative humidity, humidity ratio, and dew point temperature. Use when the user asks for an Excel tool, workbook, macro, or template for humid-air calculations, especially on Windows with desktop Excel already open and with requirements like red input cells, green output cells, calculation buttons, or reusable workbook automation."
+    },
+    {
+        "name":  "office-desktop-assistant",
+        "sourceType":  "software-repo-skill",
+        "path":  "office-repo\\skills\\office-desktop-assistant\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Automate Microsoft Word and Excel desktop work on Windows. Use when Codex needs to type into an already open Word document, create a formatted docx on disk, create or style an Excel workbook, transcribe structured image content into Excel, or prepare Office-ready weather notes and translated follow-up lines for Word."
+    },
+    {
+        "name":  "photoshop-cutout",
+        "sourceType":  "software-repo-skill",
+        "path":  "Photoshop-2024\\skills\\photoshop-cutout\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Use when Adobe Photoshop is already open on Windows and the user wants Codex to connect to the active Photoshop document, remove the background or cut out the subject, optionally place the refined result back into the source document, and export transparent plus white-background outputs."
+    },
+    {
+        "name":  "aspen-spray-dryer-reader",
+        "sourceType":  "root-global-skill",
+        "path":  "skills\\aspen-spray-dryer-reader\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Attach to an already-open Aspen Plus desktop session on Windows, inspect the live Aspen UI, capture the current Aspen window, and read spray dryer values such as outlet temperature, inlet temperature, airflow, and related results from the visible model. Use when the user says Aspen is installed/open locally and asks to connect to Aspen, read current 闆惧寲濉?or 鍠烽浘濉?values, or pull numbers from the active Aspen results page without rebuilding the model."
+    },
+    {
+        "name":  "eplan-io-closed-loop",
+        "sourceType":  "root-global-skill",
+        "path":  "skills\\eplan-io-closed-loop\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Connect to an already open EPLAN Electric P8 project on Windows, discover the active project, export a read-only PLC IO point list, and summarize the closed-loop input/output map as CSV and text. Use when the user asks to connect to EPLAN, Electric P8, a live EPLAN project, or wants PLC IO points, IO closure, module/address listings, or a reusable export workflow."
+    },
+    {
+        "name":  "excel-psychrometric-tool",
+        "sourceType":  "root-global-skill",
+        "path":  "skills\\excel-psychrometric-tool\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Build or refresh an Excel moist-air calculator workbook that derives the remaining psychrometric properties from any two independent inputs among air temperature, relative humidity, humidity ratio, and dew point temperature. Use when the user asks for an Excel tool, workbook, macro, or template for humid-air calculations, especially on Windows with desktop Excel already open and with requirements like red input cells, green output cells, calculation buttons, or reusable workbook automation."
+    },
+    {
+        "name":  "tia-openness-bag-pulse",
+        "sourceType":  "root-global-skill",
+        "path":  "skills\\tia-openness-bag-pulse\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Use when working in an open Siemens TIA Portal V17 project through Openness, especially for SCL bag pulse logic, PLC/HMI tag tables, TP1200 screens or popup screens, WinCC VB scripts, cycles, text lists, graphic lists, data records, alarm records, scheduled tasks, structured HMI tag naming, import/export loops, compile checks, or repeatable skill packaging."
+    },
+    {
+        "name":  "solidworks-geometry-airflow",
+        "sourceType":  "software-repo-skill",
+        "path":  "SolidWorks-2024-publish\\skills\\solidworks-geometry-airflow\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Connect to an already open SOLIDWORKS session on Windows, inspect the active part, read selected face area, and compute airflow and velocity pressure from the selected inlet face. Use when the user asks to connect to SOLIDWORKS, read a live model, count bodies or faces, calculate volume or selected face area, or estimate duct airflow from face area and air velocity."
+    },
+    {
+        "name":  "tia-openness-bag-pulse",
+        "sourceType":  "software-repo-skill",
+        "path":  "TIA-V17-repo\\skills\\tia-openness-bag-pulse\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Use when working in an open Siemens TIA Portal V17 project through Openness, especially for SCL bag pulse logic, PLC/HMI tag tables, TP1200 screens or popup screens, WinCC VB scripts, cycles, text lists, graphic lists, data records, alarm records, scheduled tasks, structured HMI tag naming, import/export loops, compile checks, or repeatable skill packaging."
+    },
+    {
+        "name":  "wsl-ubuntu-control",
+        "sourceType":  "software-repo-skill",
+        "path":  "Ubuntu\\skills\\wsl-ubuntu-control\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Control a local Ubuntu or other WSL distro from Windows through `wsl.exe`. Use when Codex needs to run Linux commands in a local Ubuntu terminal, inspect or modify files under `/home` or `/mnt/c`, create text files inside Ubuntu, translate Windows paths into WSL paths, or verify command output without using SSH or a remote host."
+    },
+    {
+        "name":  "wps-excel-case",
+        "sourceType":  "software-repo-skill",
+        "path":  "Wps\\skills\\wps-excel-case\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Open WPS Spreadsheets (ET) or Microsoft Excel, create a new workbook, and insert a formatted sample table or matrix. Use when the user asks to open WPS Excel, WPS琛ㄦ牸, or ET and enter a sales case, inventory sheet, attendance table, expense sheet, demo workbook, permission matrix, or image-to-Excel table with polished formatting."
+    },
+    {
+        "name":  "wps-word-insert-text",
+        "sourceType":  "software-repo-skill",
+        "path":  "Wps\\skills\\wps-word-insert-text\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Insert text into the active WPS Word or Microsoft Word document through desktop automation on Windows. Use when the user asks to type text into an already open WPS Word document, continue on the next line, add a translated line below, or open WPS Word and insert prepared content."
+    },
+    {
+        "name":  "wps-word-weather",
+        "sourceType":  "software-repo-skill",
+        "path":  "Wps\\skills\\wps-word-weather\\SKILL.md",
+        "recommendation":  "candidate-skill",
+        "description":  "Look up live weather for a city or district and insert a concise weather line into an active WPS Word or Microsoft Word document. Use when the user asks to type today\u0027s weather into WPS Word, add a translated weather line below the current text, or continue weather notes on the next line in an open document."
+    }
+]

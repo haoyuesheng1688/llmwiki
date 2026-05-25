@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Learning Code Intelligence"
+  short_description: "Project-local learning and correction loop"
+  default_prompt: "Use -learning-code-intelligence to capture this task, refresh LLM Wiki, GitNexus, and Graphify, and keep the project knowledge isolated."

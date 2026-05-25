@@ -1,0 +1,35 @@
+{
+  "name": "llmwiki-isolated-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Project-local LLM Wiki v2, GitNexus, and Graphify workspace with isolated knowledge assets.",
+  "type": "module",
+  "scripts": {
+    "check:node24": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/llmwiki.ps1 --node-version",
+    "llmwiki": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/llmwiki.ps1",
+    "llmwiki:status": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/llmwiki.ps1 lint",
+    "llmwiki:serve": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/llmwiki.ps1 serve --root .",
+    "gitnexus": "gitnexus",
+    "gitnexus:analyze": "gitnexus analyze . --skip-agents-md",
+    "gitnexus:status": "gitnexus status",
+    "gitnexus:serve": "gitnexus serve",
+    "graphify": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/graphify.ps1",
+    "import:global:dry-run": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/import-global-new-project.ps1 -DryRun",
+    "import:global": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/import-global-new-project.ps1",
+    "digest:imported": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/digest-imported-global-assets.ps1",
+    "obsidian:sync": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/sync-obsidian-inbox.ps1",
+    "obsidian:sync:refresh": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/sync-obsidian-inbox.ps1 -RefreshIndexes",
+    "obsidian:publish-intelligence": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/publish-intelligence-to-obsidian.ps1",
+    "learn:all": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/learn-all.ps1",
+    "learn:all:no-llm": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/learn-all.ps1 -SkipLlmWikiCompile",
+    "doctor": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/doctor.ps1"
+  },
+  "dependencies": {
+    "gitnexus": "^1.6.5",
+    "llm-wiki-compiler": "^0.6.0",
+    "pi-wiki": "2.0.0"
+  },
+  "devDependencies": {
+    "node": "^24.11.1"
+  }
+}

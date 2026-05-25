@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+.git/
+graphify-out/
+.graphify-cache/
+.llmwiki/
+wiki/
+sources/
+logs/
+package-lock.json

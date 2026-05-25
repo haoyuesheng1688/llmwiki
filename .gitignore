@@ -1,0 +1,22 @@
+# Local dependency/runtime folders
+node_modules/
+.venv/
+
+# Project-local generated intelligence artifacts
+.gitnexus/
+graphify-out/
+.graphify-cache/
+.llmwiki/
+wiki/
+sources/
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+
+# Logs and OS/editor noise
+logs/
+*.log
+Thumbs.db
+.DS_Store
